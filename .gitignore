@@ -1,0 +1,15 @@
+# Compiled output
+out/
+
+# JARs and libraries
+lib/
+logagg.jar
+
+# Logs
+logs/
+*.log
+
+# IDE files
+*.iml
+.idea/
+.vscode/
